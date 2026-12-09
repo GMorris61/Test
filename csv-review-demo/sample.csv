@@ -1,0 +1,4 @@
+record_id,system,retention_days,owner
+DEMO-001,Example API,30,Team A
+DEMO-002,Example Database,30,Team B
+DEMO-003,Example Queue,7,Team C
